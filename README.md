@@ -18,8 +18,9 @@
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heresfilly09&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=heresfilly09&theme=tokyonight" />
   <br><br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=heresfilly09&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=heresfilly09&theme=tokyonight&hide_border=true&background=0D1117" />
 </div>
 
 <br>
