@@ -17,9 +17,9 @@
 </p>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=heresfilly09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heresfilly09&theme=tokyonight" />
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=heresfilly09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=heresfilly09&theme=tokyonight" />
 </div>
 
 <br>
